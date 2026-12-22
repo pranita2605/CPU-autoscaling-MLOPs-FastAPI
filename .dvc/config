@@ -1,4 +1,7 @@
 [core]
-    remote = storage
+    remote = s3remote
 ['remote "storage"']
     url = /tmp/dvc-storage
+['remote "s3remote"']
+    url = s3://mlopsprojectesting2026/dvc
+    region = ap-south-1
